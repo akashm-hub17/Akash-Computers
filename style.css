@@ -1,0 +1,56 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#101a2d;background:#fff;line-height:1.5}
+a{text-decoration:none;color:inherit}
+.header{position:sticky;top:0;z-index:1000;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.nav-container{width:min(1400px,94%);margin:auto;min-height:102px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;min-width:350px}
+.brand-icon{width:76px;height:76px;border:4px solid #075fc5;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:25px;font-style:italic;color:#111}
+.brand-name{font-size:43px;font-weight:900;line-height:.9;color:#075fc5;letter-spacing:1px}
+.brand-sub{font-size:28px;font-weight:900;letter-spacing:2px;line-height:1}
+.brand small{font-size:12px;font-weight:700}
+.nav-links{display:flex;align-items:center;gap:30px;font-weight:700}
+.nav-links>a:not(.top-call):not(.top-whatsapp):hover,.nav-links .active{color:#075fc5}
+.top-call,.top-whatsapp{padding:12px 18px;border-radius:10px;color:#fff;line-height:1.15;text-align:center}
+.top-call{background:#0865d2}.top-whatsapp{background:#159532}
+.top-call span,.top-whatsapp span{font-size:17px}
+.menu-toggle{display:none;border:0;background:transparent;font-size:30px}
+.hero{min-height:435px;position:relative;color:#fff;background:#03162b url("shop.jpg") center right/cover no-repeat;overflow:hidden}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(1,17,36,.98) 0%,rgba(1,17,36,.94) 28%,rgba(1,17,36,.55) 48%,rgba(1,17,36,.05) 72%)}
+.hero-content{position:relative;width:min(1400px,94%);margin:auto;min-height:435px;display:flex;align-items:center}
+.hero-copy{max-width:640px}
+.welcome{font-size:20px;color:#1685f2;margin-bottom:5px}
+.hero h1{font-size:65px;line-height:.9;margin-bottom:15px}
+.hero h1 span{color:#0878e8}
+.hero h2{font-size:24px;margin-bottom:8px}
+.location{font-size:18px}.line{width:65px;height:3px;background:#147ff0;margin:16px 0}
+.highlights{display:flex;gap:24px;flex-wrap:wrap;font-size:14px;font-weight:700}
+.hero-buttons{display:flex;gap:18px;margin-top:22px}
+.btn{display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:9px;color:#fff;font-size:16px;font-weight:800}
+.btn b{font-size:17px}.call{background:#0874df}.whatsapp{background:#16a13b}
+.products-section,.services-section{padding:38px 4%}
+.section-title{display:flex;align-items:center;justify-content:center;gap:20px;margin-bottom:28px}
+.section-title span{height:3px;width:52px;background:#0878e8}.section-title h2{font-size:28px;color:#10203b}
+.product-grid{width:min(1200px,100%);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product-card{padding:25px;border:1px solid #e3e8ef;border-radius:12px;text-align:center;box-shadow:0 5px 18px rgba(0,0,0,.05)}
+.product-icon{font-size:45px;margin-bottom:8px}.product-card h3{color:#10203b}.product-card p{color:#667085}
+.services-section{background:#f8fafc}
+.service-grid{width:min(1320px,100%);margin:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.service-card{background:#fff;min-height:265px;border:2px solid;border-radius:10px;text-align:center;padding:17px 10px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.service-card h3{font-size:19px;color:#d52222;line-height:1.05;margin-bottom:12px}
+.service-card h4{font-size:18px;color:#0a469d;line-height:1.1;margin-bottom:10px}
+.service-card p{font-size:17px;color:#15823a;font-weight:800;line-height:1.15}
+.service-card strong{color:#0a469d;margin-top:8px}.service-card b{color:#d52222;margin-top:4px}
+.service-icon{font-size:40px;margin-top:auto;padding-top:12px}
+.blue{border-color:#0878e8}.navy{border-color:#162d79}.green{border-color:#16883d}.red{border-color:#df2424}
+.about-section{padding:65px 8%;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.small-title{color:#0878e8;font-weight:900;letter-spacing:1px}.about-section h2{font-size:38px;margin:8px 0 14px}.about-section p{color:#667085;font-size:17px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:15px}.about-points div{padding:20px;background:#f5f8fc;border-radius:10px;font-weight:700}
+.contact-section{background:#041a35;color:#fff;padding:25px 5%}
+.contact-box{max-width:1300px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.contact-box>div{padding:5px 25px;border-right:1px solid rgba(255,255,255,.18)}
+.contact-box>div:last-child{border:0}.contact-icon{font-size:37px;color:#1685f2;float:left;margin-right:12px}.contact-box h3{font-size:17px}.contact-box p{margin-top:4px}.contact-box a{color:#fff;font-weight:800}.map-btn,.chat-btn{display:inline-block!important;margin-top:8px;padding:8px 14px;border-radius:6px;background:#0878e8;color:#fff!important}.chat-btn{background:#18a33c}
+.footer{background:#0752bd;color:#fff;padding:10px 5%;display:flex;justify-content:space-between;font-size:14px}
+@media(max-width:1100px){.nav-links{gap:15px}.brand{min-width:300px}.brand-name{font-size:35px}.brand-sub{font-size:23px}.service-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:800px){.nav-container{min-height:78px}.brand-icon{width:55px;height:55px}.brand-name{font-size:27px}.brand-sub{font-size:18px}.brand small{font-size:9px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#fff;padding:20px;flex-direction:column;align-items:stretch;box-shadow:0 8px 15px rgba(0,0,0,.1)}.nav-links.open{display:flex}.hero,.hero-content{min-height:520px}.hero-overlay{background:linear-gradient(90deg,rgba(1,17,36,.98),rgba(1,17,36,.8))}.hero h1{font-size:52px}.product-grid,.about-section{grid-template-columns:1fr 1fr}.contact-box{grid-template-columns:1fr 1fr}.contact-box>div{border-right:0}.footer{flex-direction:column;gap:6px}.service-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.brand{min-width:0}.brand small{display:none}.hero{background-position:center}.hero-content{min-height:550px}.hero h1{font-size:46px}.hero h2{font-size:20px}.highlights{gap:9px;flex-direction:column}.hero-buttons{flex-direction:column;align-items:flex-start}.product-grid,.service-grid,.contact-box,.about-section{grid-template-columns:1fr}.products-section,.services-section{padding:32px 5%}.section-title h2{font-size:23px}.service-card{min-height:240px}.about-section{padding:45px 7%}.about-section h2{font-size:30px}.contact-box>div{padding:15px 5px;border-bottom:1px solid rgba(255,255,255,.15)}}
